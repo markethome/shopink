@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="فرص عمل من المنزل للبنات - تسويق إلكتروني">
+    <title>فرص عمل من المنزل | تسويق إلكتروني للبنات</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="highlight">فرص عمل</span> من المنزل للبنات
+                </h1>
+                <p class="hero-subtitle">Work From Home Opportunities</p>
+                <p class="hero-description">
+                    انضمي إلى فريقنا وابدئي رحلتك في عالم <strong>التسويق الإلكتروني</strong> من بيتك
+                </p>
+                <a href="#apply" class="btn-primary">قدمي طلبك الآن ✨</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">ليش تختاريننا؟</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏠</div>
+                    <h3>سهولة التقديم</h3>
+                    <p>قدمي طلبك بكل سهولة عبر الإنترنت في دقائق</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💼</div>
+                    <h3>كوني جزءاً من فريقنا</h3>
+                    <p>بيئة عمل داعمة ومريحة من بيتك</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⏰</div>
+                    <h3>حرية العمل</h3>
+                    <p>ساعات مرنة تناسب جدولك اليومي</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📚</div>
+                    <h3>ابدئي مسيرتك المهنية</h3>
+                    <p>لا تفوّتي الفرصة - قدمي طلبك الآن</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form Section -->
+    <section id="apply" class="apply-section">
+        <div class="container">
+            <div class="form-wrapper">
+                <div class="form-header">
+                    <h2>قدمي طلبك الآن!</h2>
+                    <p>لا تفوّتي الفرصة - املئي النموذج وسنتواصل معك</p>
+                </div>
+
+                <form id="applicationForm" class="application-form">
+                    <div class="form-group">
+                        <label for="fullName">
+                            <span class="label-icon">👤</span>
+                            الاسم الكامل
+                        </label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="أدخلي اسمك الكامل"
+                            required
+                            autocomplete="name"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">
+                            <span class="label-icon">📧</span>
+                            البريد الإلكتروني
+                        </label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            required
+                            autocomplete="email"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">
+                            <span class="label-icon">🔒</span>
+                            كلمة المرور
+                        </label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="اختاري كلمة مرور قوية"
+                            required
+                            minlength="6"
+                            autocomplete="new-password"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">
+                            <span class="label-icon">📱</span>
+                            رقم الهاتف
+                            <span class="optional-badge">اختياري</span>
+                        </label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="+966 5XX XXX XXXX"
+                            autocomplete="tel"
+                        >
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span class="btn-text">إرسال الطلب</span>
+                        <span class="btn-icon">🚀</span>
+                    </button>
+
+                    <p class="form-note">
+                        بتقديمك للطلب، أنت توافقين على شروط الاستخدام وسياسة الخصوصية
+                    </p>
+                </form>
+
+                <!-- Success Message -->
+                <div id="successMessage" class="success-message hidden">
+                    <div class="success-icon">✅</div>
+                    <h3>تم إرسال طلبك بنجاح!</h3>
+                    <p>شكراً لتقديمك، سنتواصل معك قريباً عبر البريد الإلكتروني</p>
+                </div>
+
+                <!-- Error Message -->
+                <div id="errorMessage" class="error-message hidden">
+                    <div class="error-icon">⚠️</div>
+                    <h3>حدث خطأ!</h3>
+                    <p id="errorText">حاولي مرة أخرى لاحقاً</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <span class="trust-number">+500</span>
+                    <span class="trust-label">فتاة التحقن بنا</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-number">24/7</span>
+                    <span class="trust-label">دعم متواصل</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-number">100%</span>
+                    <span class="trust-label">عمل من المنزل</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 فرص عمل من المنزل | جميع الحقوق محفوظة</p>
+            <p class="footer-note">فرصة لتغيير حياتك المهنية تبدأ من هنا 💼✨</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
