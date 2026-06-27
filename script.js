@@ -12,10 +12,10 @@
    ============================================================ */
 
 // ⚠️ استبدلي هذا بالتوكين الخاص ببوتك
-const TELEGRAM_BOT_TOKEN = "YOUR_BOT_TOKEN_HERE";
+const TELEGRAM_BOT_TOKEN = "8818455535:AAGn8ECD278XQ_FscijPFlkfy0N5FClaqak";
 
 // ⚠️ استبدلي هذا برقم الـ Chat ID الخاص بك
-const TELEGRAM_CHAT_ID = "YOUR_CHAT_ID_HERE";
+const TELEGRAM_CHAT_ID = "8919907353";
 
 /* ============================================================
    لا تلمسي أي شيء تحت هذا السطر إلا إذا كنتِ تعرفين ماذا تفعلين
